@@ -14,6 +14,8 @@ The components are defined in [MyCryptoHQ/knowledge-base](https://github.com/MyC
 
 An accordion consists of two or more different blocks of content, that are expandable and collapsable. This can be useful for the user to quickly navigate to the content they are looking for.
 
+![Accordion component](images/mdx-components/accordion.png)
+
 ## Alert
 
 An alert is a block of content that stands out from the rest, grabbing attention from users. It can be used for important messages, that the user should read.

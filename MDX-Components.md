@@ -7,6 +7,7 @@ The components are defined in [MyCryptoHQ/knowledge-base](https://github.com/MyC
 * [Accordion](#accordion)
 * [Alert](#alert)
 * [Clearfix](#clearfix)
+* [Image](#image)
 
 ---
 
@@ -46,10 +47,54 @@ This is the third content block.
 </Accordion>
 ```
 
+Note: there should be a blank line between the tag and the content, so the content will be parsed as markdown.
+
+A full example can be found in [`staying-safe/verifying-authenticity-of-desktop-app.md`](https://raw.githubusercontent.com/MyCryptoHQ/knowledge-base-content/master/staying-safe/verifying-authenticity-of-desktop-app.md).
+
 ## Alert
 
 An alert is a block of content that stands out from the rest, grabbing attention from users. It can be used for important messages, that the user should read.
 
+![Alert component](images/mdx-components/alert.png)
+
+### Props
+
+`Alert` has one prop:
+
+* `type` (string) - either "info" or "warning", defaults to "info"
+
+### Example
+
+```markdown
+<Alert>
+
+This is an example informative alert.
+
+</Alert>
+
+<Alert type="warning">
+
+This is an example warning alert.
+
+</Alert>
+```
+
+Note: there should be a blank line between the tag and the content, so the content will be parsed as markdown.
+
 ## Clearfix
 
 A [clearfix](https://learnlayout.com/clearfix.html) can be used in conjunction with floating images, to properly position content around images.
+
+### Props
+
+`Clearfix` does not have any props.
+
+### Example
+
+```markdown
+<Clearfix />
+```
+
+## Image
+
+TODO.

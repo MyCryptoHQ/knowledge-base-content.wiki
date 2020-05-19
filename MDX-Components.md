@@ -16,6 +16,36 @@ An accordion consists of two or more different blocks of content, that are expan
 
 ![Accordion component](images/mdx-components/accordion.png)
 
+There are two components for the accordion: `Accordion` and `AccordionItem`. Each content block should be wrapped in an `AccordionItem`, and all `AccordionItem`s should be wrapped in one `Accordion`.
+
+### Props
+
+`AccordionItem` has one prop:
+
+* `title` (string) (_required_) - the title to show for the content block.
+
+### Example
+
+```markdown
+<Accordion>
+<AccordionItem title="First block">
+
+This is the first content block.
+
+</AccordionItem>
+<AccordionItem title="Second block">
+
+This is the second content block.
+
+</AccordionItem>
+<AccordionItem title="Thid block">
+
+This is the third content block.
+
+</AccordionItem>
+</Accordion>
+```
+
 ## Alert
 
 An alert is a block of content that stands out from the rest, grabbing attention from users. It can be used for important messages, that the user should read.
